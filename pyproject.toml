@@ -1,0 +1,11 @@
+[project]
+name = "gpu-otel-demo-v2"
+version = "0.2.0"
+description = "Fake DCGM exporter demo for Databricks Zerobus OTEL ingest"
+requires-python = ">=3.11"
+dependencies = [
+  "prometheus-client>=0.22.0",
+]
+
+[tool.uv]
+package = false
